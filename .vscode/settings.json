@@ -1,0 +1,19 @@
+{
+  "workbench.colorTheme": "Dark+",
+  "editor.tabSize": 2,
+  "editor.formatOnPaste": true,
+  "files.autoSave": "onFocusChange",
+  "editor.formatOnSave": true,
+  "editor.wordWrap": "wordWrapColumn",
+  "editor.wordWrapColumn": 60,
+  "prettier.printWidth": 60,
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // "editor.quickSuggestions": {
+  //   "other": "off",
+  //   "comments": "off",
+  //   "strings": "off"
+  // },
+  // "editor.suggestOnTriggerCharacters": false,
+  // "editor.parameterHints.enabled": false,
+  // "editor.inlineSuggest.enabled": false
+}

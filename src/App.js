@@ -1,7 +1,7 @@
-import "./App.css";
+import Body from "./components/Body.jsx";
 
-function App() {
-  return <div className="bg-white text-teal-500">Welcome to Govindass!</div>;
-}
+const App = () => {
+  return <Body />;
+};
 
 export default App;
